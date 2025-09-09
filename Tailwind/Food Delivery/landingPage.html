@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FoodieExpress</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Epunda+Slab:ital,wght@0,300..900;1,300..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+      integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="landingPage.css" />
+  </head>
+
+  <body>
+    <div>
+      <!-- Header -->
+      <div
+        class="bg-orange-500 p-4 flex justify-between items-center h-20 mx-auto"
+      >
+        <div class="flex justify-between text-3xl">
+          <i class="fa-solid fa-burger flex justify-between items-center"></i>
+          <h1 class="text-white font-semibold">FoodieExpress</h1>
+        </div>
+        <div>
+          <ul class="flex justify-between items-center gap-4">
+            <li class="font-semibold">Fast Delivery</li>
+            <li class="font-semibold">Fresh Ingredients</li>
+            <li class="font-semibold">24/7</li>
+          </ul>
+        </div>
+        <div class="flex justify-between items-center gap-4">
+          <button
+            class="order-btn font-semibold mx-auto p-3 hover:bg-indigo-700"
+          >
+            Order Now 🚀
+          </button>
+          <button
+            class="order-btn font-semibold mx-auto p-3 hover:bg-indigo-700"
+          >
+            View Menu
+          </button>
+        </div>
+      </div>
+
+      <!-- Hero Section -->
+      <section>
+        <div class="image">
+          <p>
+            Experience the finest flavors from local restaurants delivered fresh
+            to your doorstep. Order now and taste the difference quality makes.
+          </p>
+        </div>
+      </section>
+
+      <!-- Feature -->
+      <main>
+        <div class="p-8">
+          <div class="p-12 space-y-6">
+            <h2
+              class="flex justify-center items-center font-semibold text-4xl text-orange-600"
+            >
+              Featured Dishes
+            </h2>
+            <h4 class="flex items-center justify-center text-lg mt-3 mb-8">
+              Discover our most popular dishes, crafted with the finest
+              ingredients
+            </h4>
+          </div>
+          <!-- stats grid -->
+          <div class="grid grid-cols-4 gap-x-6">
+            <!-- 1st -->
+            <div
+              class="card bg-white rounded-xl shadow-lg overflow-hidden card-hover transition-all duration-300"
+            >
+              <div
+                class="h-40 bg-gradient-to-br from-orange-100 to-orange-200 flex items-center justify-center text-6xl"
+              >
+                <img
+                  src="https://images.pexels.com/photos/367915/pexels-photo-367915.jpeg"
+                  alt="PIZZA"
+                />
+              </div>
+              <div
+                class="p-6 h-60 bg-gradient-to-br from-orange-100 to-orange-200"
+              >
+                <div class="flex justify-between items-center mb-2">
+                  <span
+                    class="bg-red-200 text-orange-800 px-3 py-1 rounded-full text-sm font-medium"
+                    >Pizza</span
+                  >
+                  <span class="text-2xl font-bold text-orange-500">$24.99</span>
+                </div>
+                <div class="pt-2 space-y-1">
+                  <h3 class="font-medium text-lg">Gourmet Pizza Margherita</h3>
+                  <p class="text-sm text-gray-600">
+                    Fresh mozzarella, basil, and premium tomato sauce
+                  </p>
+                </div>
+                <div class="flex justify-center items-center pt-6">
+                  <button
+                    class="bg-indigo-600 text-white px-5 py-2 rounded-lg hover:bg-indigo-700"
+                  >
+                    Add To Cart
+                  </button>
+                </div>
+              </div>
+            </div>
+            <!-- 2nd -->
+            <div
+              class="card bg-white rounded-xl shadow-lg overflow-hidden card-hover transition-all duration-300"
+            >
+              <div
+                class="h-40 bg-gradient-to-br from-orange-100 to-orange-200 flex items-center justify-center text-6xl"
+              >
+                <img
+                  src="https://images.pexels.com/photos/11654303/pexels-photo-11654303.jpeg"
+                  alt="SALMON"
+                />
+              </div>
+              <div
+                class="p-6 h-60 bg-gradient-to-br from-orange-100 to-orange-200"
+              >
+                <div class="flex justify-between items-center mb-2">
+                  <span
+                    class="bg-red-200 text-orange-800 px-3 py-1 rounded-full text-sm font-medium"
+                    >Healthy</span
+                  >
+                  <span class="text-2xl font-bold text-orange-500">$19.99</span>
+                </div>
+                <div class="pt-2 space-y-1">
+                  <h3 class="font-medium text-lg">Asian Fusion Bowl</h3>
+                  <p class="text-sm text-gray-600">
+                    Grilled salmon with quinoa and avocado
+                  </p>
+                </div>
+                <div class="flex justify-center items-center pt-6">
+                  <button
+                    class="bg-indigo-600 text-white px-5 py-2 rounded-lg hover:bg-indigo-700"
+                  >
+                    Add To Cart
+                  </button>
+                </div>
+              </div>
+            </div>
+            <!-- 3rd -->
+            <div
+              class="card bg-white rounded-xl shadow-lg overflow-hidden card-hover transition-all duration-300"
+            >
+              <div
+                class="h-40 bg-gradient-to-br from-orange-100 to-orange-200 flex items-center justify-center text-6xl"
+              >
+                <img
+                  src="https://images.pexels.com/photos/3616956/pexels-photo-3616956.jpeg"
+                  alt="BURGER"
+                />
+              </div>
+              <div
+                class="p-6 h-60 bg-gradient-to-br from-orange-100 to-orange-200"
+              >
+                <div class="flex justify-between items-center mb-2">
+                  <span
+                    class="bg-red-200 text-orange-800 px-3 py-1 rounded-full text-sm font-medium"
+                    >Burger</span
+                  >
+                  <span class="text-2xl font-bold text-orange-500">$28.99</span>
+                </div>
+                <div class="pt-2 space-y-1">
+                  <h3 class="font-medium text-lg">Artisan Burger Deluxe</h3>
+                  <p class="text-sm text-gray-600">
+                    Wagyu beef with truffle aioli and aged cheddar
+                  </p>
+                </div>
+                <div class="flex justify-center items-center pt-6">
+                  <button
+                    class="bg-indigo-600 text-white px-5 py-2 rounded-lg hover:bg-indigo-700"
+                  >
+                    Add To Cart
+                  </button>
+                </div>
+              </div>
+            </div>
+            <!-- 4th -->
+            <div
+              class="card bg-white rounded-xl shadow-lg overflow-hidden card-hover transition-all duration-300"
+            >
+              <div
+                class="h-40 bg-gradient-to-br from-orange-100 to-orange-200 flex items-center justify-center text-6xl"
+              >
+                <img
+                  src="https://images.pexels.com/photos/1414234/pexels-photo-1414234.jpeg"
+                  alt="CAKE"
+                />
+              </div>
+              <div
+                class="p-6 h-60 bg-gradient-to-br from-orange-100 to-orange-200"
+              >
+                <div class="flex justify-between items-center mb-2">
+                  <span
+                    class="bg-red-200 text-orange-800 px-3 py-1 rounded-full text-sm font-medium"
+                    >Desserts
+                  </span>
+                  <span class="text-2xl font-bold text-orange-500">$12.99</span>
+                </div>
+                <div class="pt-2 space-y-1">
+                  <h3 class="font-medium text-lg">Chocolate Lava Cake</h3>
+                  <p class="text-sm text-gray-600">
+                    Warm cake with molten center and vanilla ice cream
+                  </p>
+                </div>
+                <div class="flex justify-center items-center pt-6">
+                  <button
+                    class="bg-indigo-600 text-white px-5 py-2 rounded-lg hover:bg-indigo-700"
+                  >
+                    Add To Cart
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- MENU BUTTON -->
+          <div class="flex justify-center items-center p-12">
+            <button
+              class="menu bg-gradient-to-br from-orange-400 to bg-orange-700 p-4 rounded-xl shadow-lg hover:bg-indigo-700"
+            >
+              View Full Menu
+            </button>
+          </div>
+        </div>
+      </main>
+      <!-- WorkFlow -->
+      <div class="p-2 pb-8 bg-gray-100">
+        <!-- title -->
+        <div class="p-12 space-y-6">
+          <h2
+            class="flex justify-center items-center font-semibold text-4xl text-orange-600"
+          >
+            How It Works
+          </h2>
+          <h4 class="flex items-center justify-center text-lg mt-3 mb-8">
+            Getting your favorite food delivered is simple and fast
+          </h4>
+        </div>
+        <!-- flow -->
+        <div class="grid grid-cols-4">
+          <!-- 1st -->
+          <div class="text-center">
+            <div class="relative mb-6">
+              <div
+                class="w-20 h-20 btn-primary bg-orange-500 rounded-full flex items-center justify-center text-3xl mx-auto mb-4 hover:scale-110 transition-transform"
+              >
+                📱
+              </div>
+              <div
+                class="absolute -top-2 -right-2 w-8 h-8 bg-yellow-400 text-gray-800 rounded-full flex items-center justify-center text-sm font-bold"
+              >
+                01
+              </div>
+            </div>
+            <div class="text-xl font-semibold mb-3">Browse & Choose</div>
+            <div class="text-gray-600">
+              Explore our menu and select your favorites
+            </div>
+          </div>
+
+          <!-- 2nd -->
+          <div class="text-center">
+            <div class="relative mb-6">
+              <div
+                class="w-20 h-20 btn-primary bg-orange-500 rounded-full flex items-center justify-center text-3xl mx-auto mb-4 hover:scale-110 transition-transform"
+              >
+                🛒
+              </div>
+              <div
+                class="absolute -top-2 -right-2 w-8 h-8 bg-yellow-400 text-gray-800 rounded-full flex items-center justify-center text-sm font-bold"
+              >
+                02
+              </div>
+            </div>
+            <div class="text-xl font-semibold mb-3">Place Your Order</div>
+            <div class="text-gray-600">Add to cart and securely checkout</div>
+          </div>
+
+          <!-- 3rd -->
+          <div class="text-center">
+            <div class="relative mb-6">
+              <div
+                class="w-20 h-20 btn-primary bg-orange-500 rounded-full flex items-center justify-center text-3xl mx-auto mb-4 hover:scale-110 transition-transform"
+              >
+                👨‍🍳
+              </div>
+              <div
+                class="absolute -top-2 -right-2 w-8 h-8 bg-yellow-400 text-gray-800 rounded-full flex items-center justify-center text-sm font-bold"
+              >
+                03
+              </div>
+            </div>
+            <div class="text-xl font-semibold mb-3">We Prepare</div>
+            <div class="text-gray-600">
+              Chefs prepare with fresh ingredients
+            </div>
+          </div>
+
+          <!-- 4th -->
+          <div class="text-center">
+            <div class="relative mb-6">
+              <div
+                class="w-20 h-20 btn-primary bg-orange-500 rounded-full flex items-center justify-center text-3xl mx-auto mb-4 hover:scale-110 transition-transform"
+              >
+                <i class="fa-solid fa-truck"></i>
+              </div>
+              <div
+                class="absolute -top-2 right-1 w-8 h-8 bg-yellow-400 text-gray-800 rounded-full flex items-center justify-center text-sm font-bold"
+              >
+                04
+              </div>
+            </div>
+            <div class="text-xl font-semibold mb-3">Fast Delivery</div>
+            <div class="text-gray-600">Hot and fresh to your doorstep</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Why Chosse -->
+      <div class="p-8">
+        <!-- title -->
+        <div class="p-12">
+          <h2
+            class="flex justify-center items-center font-semibold text-4xl text-orange-600"
+          >
+            Why Choose Us?
+          </h2>
+          <h4 class="flex justify-center items-center mt-3 mb-8 text-lg">
+            We're committed to providing the best food delivery experience
+          </h4>
+        </div>
+
+        <!-- stats grid -->
+        <div class="grid grid-cols-3 gap-8">
+          <!-- 1st -->
+          <div
+            class="text-center p-8 bg-gray-100 rounded-xl hover:shadow-lg transition-all"
+          >
+            <div
+              class="w-16 h-16 bg-orange-500 rounded-full text-2xl flex justify-center items-center text-white font-bold btn-primary mx-auto mb-6 animate-bounce"
+            >
+              ⚡
+            </div>
+            <div class="flex justify-center items-center">Lightning Fast</div>
+            <div class="flex justify-center items-center">
+              Average delivery under 30 minutes
+            </div>
+          </div>
+          <!-- 2nd -->
+          <div
+            class="text-center p-8 bg-gray-100 rounded-xl hover:shadow-lg transition-all"
+          >
+            <div
+              class="w-16 h-16 bg-orange-500 rounded-full text-2xl flex justify-center items-center text-white font-bold btn-primary mx-auto mb-6 animate-bounce"
+            >
+              🌱
+            </div>
+            <div class="flex justify-center items-center">
+              Fresh Ingredients
+            </div>
+            <div class="flex justify-center items-center">
+              Sourced daily from local farms
+            </div>
+          </div>
+          <!-- 3rd -->
+          <div
+            class="text-center p-8 bg-gray-100 rounded-xl hover:shadow-lg transition-all"
+          >
+            <div
+              class="w-16 h-16 bg-orange-500 rounded-full text-2xl flex justify-center items-center text-white font-bold btn-primary mx-auto mb-6 animate-bounce"
+            >
+              👨‍🍳
+            </div>
+            <div class="flex justify-center items-center">Expert Chefs</div>
+            <div class="flex justify-center items-center">
+              Award-winning culinary professionals
+            </div>
+          </div>
+          <!-- 4th -->
+          <div
+            class="text-center p-8 bg-gray-100 rounded-xl hover:shadow-lg transition-all"
+          >
+            <div
+              class="w-16 h-16 bg-orange-500 rounded-full text-2xl flex justify-center items-center text-white font-bold btn-primary mx-auto mb-6 animate-bounce"
+            >
+              <i class="fa-regular fa-eye-slash"></i>
+            </div>
+            <div class="flex justify-center items-center">Secure Payments</div>
+            <div class="flex justify-center items-center">
+              Bank-level security protection
+            </div>
+          </div>
+          <!-- 5th -->
+          <div
+            class="text-center p-8 bg-gray-100 rounded-xl hover:shadow-lg transition-all"
+          >
+            <div
+              class="w-16 h-16 bg-orange-500 rounded-full text-2xl flex justify-center items-center text-white font-bold btn-primary mx-auto mb-6 animate-bounce"
+            >
+              <i class="fa-solid fa-headphones"></i>
+            </div>
+            <div class="flex justify-center items-center">24/7 Support</div>
+            <div class="flex justify-center items-center">
+              Round-the-clock customer service
+            </div>
+          </div>
+          <!-- 6th -->
+          <div
+            class="text-center p-8 bg-gray-100 rounded-xl hover:shadow-lg transition-all"
+          >
+            <div
+              class="w-16 h-16 bg-orange-500 rounded-full text-2xl flex justify-center items-center text-white font-bold btn-primary mx-auto mb-6 animate-bounce"
+            >
+              <i class="fa-regular fa-money-bill-1"></i>
+            </div>
+            <div class="flex justify-center items-center">Best Prices</div>
+            <div class="flex justify-center items-center">
+              Competitive pricing with loyalty rewards
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Footer -->
+      <div
+        class="grid grid-cols-3 gap-8 mt-14 px-12 pt-12 pb-12 bg-gray-800 text-white"
+      >
+        <!-- left -->
+        <div>
+          <div class="flex text-3xl pb-4">
+            <i
+              class="fa-solid fa-burger flex justify-between items-center text-yellow-500 font-bold"
+            ></i>
+            <span class="text-yellow-500 text-3xl font-bold"
+              >FoodieExpress</span
+            >
+          </div>
+          <div class="pb-4">
+            <p>
+              Delivering exceptional culinary experiences straight to your
+              doorstep. Fresh ingredients, expert preparation, and
+              lightning-fast delivery.
+            </p>
+          </div>
+          <div>
+            <button class="p-2 border-white border-2 rounded-lg animate-pulse">
+              📱 Download App
+            </button>
+          </div>
+        </div>
+
+        <!-- middle -->
+        <div class="px-20 space-x-16">
+          <div class="pt-1 pb-2">
+            <span
+              class="flex justify-center items-start text-lg text-yellow-500"
+              >Quick Links</span
+            >
+          </div>
+          <div>
+            <ul>
+              <li>
+                <button class="p-1 hover:text-orange-500">Menu</button>
+              </li>
+              <li>
+                <button class="p-1 hover:text-orange-500">About Us</button>
+              </li>
+              <li>
+                <button class="p-1 hover:text-orange-500">Contact</button>
+              </li>
+              <li>
+                <button class="p-1 hover:text-orange-500">Careers</button>
+              </li>
+              <li>
+                <button class="p-1 hover:text-orange-500">
+                  Partner with Us
+                </button>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <!-- right -->
+        <div class="space-x-16 px-15 pt-1 pb-2">
+          <span
+            class="mb-2 flex justify-center items-start text-lg text-yellow-500"
+            >Contact</span
+          >
+          <ul>
+            <li class="p-1">📞 01760416584</li>
+            <li class="p-1">✉️ pramaniksartho@gmail.com</li>
+            <li class="p-1">📍 DIU Smart City, Ashulia</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
