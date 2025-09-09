@@ -1,0 +1,185 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    
+}
+body{
+    background:linear-gradient(90deg, #e3ffe7 0%, #d9e7ff 100%);
+}
+.form-section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+    position: relative;
+}
+.form-container{    
+    margin-top: 100px;
+    padding: 2.5rem;
+    width: 100%;
+    max-width: 500px; 
+    background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%);
+    border-radius: 20px;
+    box-shadow: 
+        0 20px 40px rgba(0, 0, 0, 0.1),
+        0 10px 20px rgba(0, 0, 0, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+.header{
+    padding:20px 10px;
+    
+}
+#head{
+    font-size: 2rem;
+    font-weight: 700;
+    color: #333;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    background-clip: text;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 0.5rem;
+    margin-top: -20px;
+}
+#sub-head{
+    color: #666;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.95rem;
+}
+.reg-form{
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.name label{
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+    color: #333;
+    font-size:1.3rem;
+}
+.name input{
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border:2px solid #e1e5e9;
+    margin-bottom: 0.5rem;
+    border-radius: 10px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    background: #f8f9fa;   
+}
+.email label{
+    display: block;
+    margin-top: -25px;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+    color: #333;
+    font-size:1.3rem;
+}
+.email input{
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border:2px solid #e1e5e9;
+    border-radius: 10px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    background: #f8f9fa;
+
+}
+.password label{
+    display: block;
+    font-size: 1.4rem;
+    font-weight: 500;
+    margin-top: -20px;
+    margin-bottom: 0.5rem;
+    color: #333;
+}
+.password input{
+    width:100%;
+    padding: 0.75rem 1rem;
+    border-radius: 10px;
+    border:2px solid #e1e5e9;
+    transition: all 0.3s ease;
+    background: #f8f9fa;
+}
+.confirm-pass label{
+    display: block;
+    font-size: 1.3rem;
+    font-weight:500%;
+    margin-top: -17px;
+    margin-bottom: 0.5rem;
+    color: #333;
+}
+.confirm-pass input{
+    width:100%;
+    padding: 0.75rem 1rem;
+    border-radius: 10px;
+    border:2px solid #e1e5e9;
+    transition: all 0.3s ease;
+    background: #f8f9fa;
+}
+#btn{
+    background: transparent;
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    padding: 1rem;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 1.2rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: .75rem;
+    position: relative;
+    overflow: hidden;
+    outline: none; 
+
+}
+.submit:hover {
+    transform: translateY(-2px);
+    /* box-shadow: 
+        0 10px 25px rgba(102, 126, 234, 0.3),
+        0 5px 10px rgba(0, 0, 0, 0.1); */
+    outline: none;
+}
+.submit:active {
+    transform: translateY(0);
+    outline: none;
+}
+.submit::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+    transition: left 0.5s;
+    outline: none;
+}
+
+.form-footer{
+    margin-top: 10px;
+    display: flex;
+    padding: 2px;
+    justify-content: center;
+    font-weight: 400;
+}
+.sign{
+    margin-left: 5px;
+    outline: none;
+    cursor: pointer;
+    background: transparent;
+    border: none;
+    color: blue;
+    text-decoration: underline;
+    text-underline-position: below;
+}

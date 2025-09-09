@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <title>HTML</title>
+    <link rel="stylesheet" href="register.css">
+</head>
+<body>
+    <div class="form-section">
+        <div class="form-container">
+            <div class="header">
+                <h2 id="head">Create Your Account</h1>
+                <h5 id="sub-head">Enter your details below to get started</h5>
+            </div>
+            
+            <form class="reg-form">
+                <div class="name">
+                    <label for="FirstName">First Name</label>
+                    <input type="text" placeholder="Sartho" required>
+                    <label for="LastName">Last Name</label>
+                    <input type="text" placeholder="Pramanik">  
+                </div>
+                
+    
+                <div class="email">
+                    <label for="email">Email Address</label>
+                    <input type="email" placeholder="sartho@example.com" required>
+                </div>
+    
+                <div class="password">
+                    <label for="password">Password</label>
+                    <input type="password" placeholder="Create a Strong Password" required minlength="8">
+                </div>
+    
+                <div class="confirm-pass">
+                    <label for="confirm-pass">Confirm Password</label>
+                    <input type="password" placeholder="Confirm Your Password" required>
+                </div>
+    
+                <div class="submit">
+                    <button id="btn" type="submit">Create Account</button>
+                </div>
+            </form>
+            <div class="form-footer">
+                <p>Already have an account? </p>
+                <button class="sign">Sign in</button>
+            </div>  
+        </div>
+    </div>
+</body>
+</html>
